@@ -1,0 +1,47 @@
+{
+  "episode": "Quiz: stuck in a lift",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "लिफ़्ट बीच में अटक गई, और लाइट चली गई! दरवाज़ा ज़ोर से खोलोगे, या बटन दबाओगे? पहले कमेंट में जवाब लिखो!",
+      "en": "The lift is stuck and the lights are out! Force the door open, or press a button? Comment your answer first!",
+      "visual": "The lift jolts and stops, lights go out. Split choice 'A: FORCE DOOR' vs 'B: ALARM BUTTON'. Comment bubble."
+    },
+    {
+      "shot": "force",
+      "label_hi": "दरवाज़ा खोलना: ख़तरा!",
+      "label_en": "FORCING THE DOOR: DANGER",
+      "hi": "लिफ़्ट दो मंज़िलों के बीच हो सकती है। दरवाज़ा खोलकर निकलने की कोशिश में, नीचे गहरे शाफ़्ट में गिरने का ख़तरा है!",
+      "en": "The lift may be between floors. Trying to climb out risks falling into the deep shaft!",
+      "visual": "X-ray of the shaft: the lift sits between two floors, a gap opens to the deep shaft below when the door is pried (cut before anyone falls). Red tint, label 'FORCING THE DOOR: DANGER'."
+    },
+    {
+      "shot": "alarm",
+      "label_hi": "अलार्म बटन",
+      "label_en": "ALARM BUTTON",
+      "hi": "सही तरीका: घंटी वाला अलार्म बटन दबाओ, या लिफ़्ट के फ़ोन और अपने मोबाइल से मदद बुलाओ।",
+      "en": "The right way: press the bell alarm button, or call for help on the lift phone or your mobile.",
+      "visual": "Purza presses the bell button, sound rings; he dials on the lift phone and his mobile. Green glow, label 'ALARM BUTTON'."
+    },
+    {
+      "shot": "calm",
+      "label_hi": "घबराओ मत",
+      "label_en": "STAY CALM",
+      "hi": "घबराओ मत, लिफ़्ट में हवा आती रहती है, और ब्रेक उसे गिरने नहीं देते। मदद आने तक आराम से बैठे रहो।",
+      "en": "Don't panic. Air keeps coming in and the brakes won't let it fall. Sit calmly until help arrives.",
+      "visual": "Air-flow arrows enter through vents; X-ray shows the brakes gripping the rails. Purza sits calmly. Label 'STAY CALM'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "तो सही जवाब है, अलार्म बटन! ये वीडियो उस दोस्त को भेजो जो लिफ़्ट से डरता है, और सब्सक्राइब करना मत भूलना!",
+      "en": "So the right answer is the alarm button! Send this to a friend who's scared of lifts, and subscribe!",
+      "visual": "'✓ ALARM BUTTON' stamp, share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: Inside a steel apartment lift, button panel with a yellow bell alarm button, lift phone, emergency light. Lights flicker off, dim emergency light on."
+}

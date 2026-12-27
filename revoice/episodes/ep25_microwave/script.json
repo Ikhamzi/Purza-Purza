@@ -1,0 +1,71 @@
+{
+  "episode": "Microwave oven",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "माइक्रोवेव दो मिनट में खाना गर्म कर देता है, पर अंदर स्टील का चम्मच रख दो तो चिंगारियाँ! ऐसा क्यों? चलो, पुर्ज़े-पुर्ज़े खोलकर देखते हैं!",
+      "en": "A microwave heats food in two minutes, but put a steel spoon inside and it sparks! Why? Let's open it up, part by part!",
+      "visual": "Microwave hums, food steams; then a steel spoon inside sparks with small blue arcs (cut quickly). Purza jumps. Scan transition."
+    },
+    {
+      "shot": "magnetron",
+      "label_hi": "मैग्नेट्रॉन",
+      "label_en": "MAGNETRON",
+      "hi": "सबसे पहले, मैग्नेट्रॉन। यही माइक्रोवेव का दिल है, जो बिजली को माइक्रोवेव नाम की अदृश्य लहरों में बदल देता है।",
+      "en": "First, the magnetron. It's the microwave's heart, turning electricity into invisible waves called microwaves.",
+      "visual": "X-ray: the magnetron at the side glows, emitting wavy microwave lines. Label 'MAGNETRON'."
+    },
+    {
+      "shot": "waveguide",
+      "label_hi": "वेवगाइड",
+      "label_en": "WAVEGUIDE",
+      "hi": "ये लहरें एक धातु की नली, यानी वेवगाइड से होकर, खाने वाले डिब्बे में पहुँचती हैं, और धातु की दीवारों से टकराकर हर तरफ़ फैल जाती हैं।",
+      "en": "The waves travel through a metal channel called the waveguide into the cooking box, bouncing off the metal walls everywhere.",
+      "visual": "Waves travel through the waveguide into the box and bounce off the metal walls in zig-zags. Label 'WAVEGUIDE'."
+    },
+    {
+      "shot": "water",
+      "label_hi": "पानी के कण",
+      "label_en": "WATER MOLECULES",
+      "hi": "ये लहरें खाने के अंदर पानी के कणों को तेज़ी से हिलाती हैं। हिलने से गर्मी बनती है, और खाना अंदर से गर्म होता है। सूखी प्लेट ज़्यादा गर्म नहीं होती।",
+      "en": "The waves shake the water molecules in food very fast. That shaking makes heat. A dry plate barely warms up.",
+      "visual": "Zoom into the dal: water molecules wiggle fast and glow orange; the plate stays cool blue. Label 'WATER MOLECULES'."
+    },
+    {
+      "shot": "danger",
+      "label_hi": "ख़तरा: धातु",
+      "label_en": "DANGER: METAL",
+      "hi": "लेकिन धातु इन लहरों को सोखती नहीं, बल्कि उछाल देती है। नुकीले चम्मच या फ़ॉयल के किनारों पर बिजली जमा होकर चिंगारी बनती है, जिससे आग लग सकती है!",
+      "en": "But metal doesn't absorb the waves, it reflects them. Charge builds at spoon edges or foil and sparks fly, which can start a fire!",
+      "visual": "Red tint: waves bounce off the spoon; sparks gather at its edges and foil corners (cut before fire). Label 'DANGER: METAL'."
+    },
+    {
+      "shot": "door",
+      "label_hi": "दरवाज़े की जाली",
+      "label_en": "DOOR MESH",
+      "hi": "इसीलिए दरवाज़े के शीशे में धातु की जाली होती है। इसके छेद लहरों से छोटे हैं, तो रोशनी बाहर आती है, पर माइक्रोवेव नहीं।",
+      "en": "That's why the door glass has a metal mesh. Its holes are smaller than the waves, so light gets out but microwaves don't.",
+      "visual": "Macro of the door mesh: tiny holes smaller than the wave; light passes out, microwave waves bounce back. Label 'DOOR MESH'."
+    },
+    {
+      "shot": "interlock",
+      "label_hi": "दरवाज़े का स्विच",
+      "label_en": "DOOR INTERLOCK",
+      "hi": "और दरवाज़ा खुलते ही ख़ास स्विच मैग्नेट्रॉन को तुरंत बंद कर देते हैं। जाली, स्विच और धातु के डिब्बे, मिलकर हमें सुरक्षित रखते हैं!",
+      "en": "And the moment the door opens, special switches shut off the magnetron. Mesh, switches and metal box keep us safe together!",
+      "visual": "The door opens; interlock switch X-ray clicks; the magnetron instantly goes dark. Mesh, switches and box get ✓. Purza gives thumbs-up."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगले एपिसोड में: एटीएम मशीन नोट कैसे गिनती है! ये वीडियो उस दोस्त को भेजो जो माइक्रोवेव में चम्मच छोड़ देता है, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next episode: how does an ATM count notes? Send this to the friend who leaves spoons in the microwave, and subscribe!",
+      "visual": "End card: ATM silhouette for next episode. Share arrow ('friend who leaves spoons in the microwave'), subscribe click."
+    }
+  ],
+  "set": "SET: Modern kitchen counter with a microwave oven, a bowl of dal, a ceramic plate, a steel spoon. Warm light. Purza on the counter."
+}

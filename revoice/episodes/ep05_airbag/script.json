@@ -1,0 +1,62 @@
+{
+  "episode": "Car airbag",
+  "tail_seconds": 2.5,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "60 की रफ़्तार पर कार दीवार से टकराई, और ड्राइवर का सिर सीधा स्टीयरिंग की तरफ़! सिर्फ़ एक सेकंड के दसवें हिस्से में उसे कौन बचाएगा? चलो, पुर्ज़े-पुर्ज़े खोलकर देखते हैं!",
+      "en": "A car hits a wall at 60, and the driver's head flies at the steering wheel! What can save him in a tenth of a second? Let's open it up, part by part!"
+    },
+    {
+      "shot": "sensor",
+      "label_hi": "क्रैश सेंसर",
+      "label_en": "CRASH SENSOR",
+      "hi": "सबसे पहले, कार के आगे लगा है क्रैश सेंसर। जैसे ही कार अचानक रुकती है, ये पलक झपकने से पहले सिग्नल भेज देता है।",
+      "en": "First, a crash sensor sits at the front of the car. The moment the car stops suddenly, it sends a signal faster than a blink."
+    },
+    {
+      "shot": "ecu",
+      "label_hi": "कंट्रोल यूनिट",
+      "label_en": "AIRBAG CONTROL UNIT",
+      "hi": "ये सिग्नल पहुँचता है एयरबैग कंट्रोल यूनिट तक, यानी कार का छोटा सा दिमाग़। ये तय करता है कि टक्कर सच में ख़तरनाक है, या बस एक गड्ढा।",
+      "en": "The signal reaches the airbag control unit, the car's little brain. It decides whether this is a real crash or just a pothole."
+    },
+    {
+      "shot": "inflator",
+      "label_hi": "इन्फ्लेटर",
+      "label_en": "INFLATOR",
+      "hi": "ख़तरा पक्का होते ही, स्टीयरिंग के अंदर छिपा इन्फ्लेटर जल उठता है, और पल भर में ढेर सारी गैस बना देता है।",
+      "en": "Once danger is confirmed, the inflator hidden in the steering wheel fires and makes a burst of gas in an instant."
+    },
+    {
+      "shot": "bag",
+      "label_hi": "नायलॉन एयरबैग",
+      "label_en": "NYLON AIRBAG",
+      "hi": "ये गैस मुड़े हुए नायलॉन के थैले को भर देती है, और सिर्फ़ तीस मिलीसेकंड में एयरबैग पूरा फूल जाता है!",
+      "en": "The gas fills a folded nylon bag, and in just thirty milliseconds the airbag is fully open!"
+    },
+    {
+      "shot": "danger",
+      "label_hi": "ख़तरा!",
+      "label_en": "DANGER",
+      "hi": "लेकिन अगर एयरबैग पत्थर जैसा सख़्त रहे, तो सिर उससे टकराकर ज़ोर से उछलेगा। और बिना सीट बेल्ट के, फूलता एयरबैग ख़ुद चोट दे सकता है!",
+      "en": "But if the airbag stayed rock hard, the head would bounce off it. And without a seat belt, the bursting airbag itself can hurt!"
+    },
+    {
+      "shot": "safe",
+      "label_hi": "वेंट होल + सीट बेल्ट",
+      "label_en": "VENT HOLES + SEAT BELT",
+      "hi": "इसीलिए एयरबैग के पीछे छोटे छेद होते हैं। सिर टकराते ही गैस धीरे से बाहर निकलती है, और एयरबैग तकिए की तरह सिर को थाम लेता है। सीट बेल्ट और एयरबैग, मिलकर जान बचाते हैं!",
+      "en": "That's why the airbag has small vent holes. As the head lands, gas slowly escapes and the airbag catches it like a pillow. Seat belt and airbag together save lives!"
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगले एपिसोड में: प्रेशर कुकर फटता क्यों नहीं! ऐसे ही पुर्ज़े खोलते रहने के लिए चैनल को सब्सक्राइब करना मत भूलना!",
+      "en": "Next episode: why a pressure cooker doesn't explode! Subscribe to keep opening up machines with Purza!"
+    }
+  ]
+}

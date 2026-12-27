@@ -1,0 +1,63 @@
+{
+ "episode": "Lightning rod",
+ "tail_seconds": 3.0,
+ "end_title": "HOW DOES A LIGHTNING PROTECTION SYSTEM WORK?",
+ "lines": [
+  {
+   "shot": "hook",
+   "label_hi": "",
+   "label_en": "",
+   "hi": "आसमान से बिजली सीधे इस ऊँची इमारत पर गिरी… अंदर बैठे लोगों का क्या होगा? चलो, इसे खोलकर देखते हैं!",
+   "en": "Lightning struck this tall building… what happens to the people inside? Let's open it up!"
+  },
+  {
+   "shot": "rod",
+   "label_hi": "लाइटनिंग रॉड",
+   "label_en": "LIGHTNING ROD",
+   "hi": "सबसे पहले, हमें बिजली के लिए एक सुरक्षित जगह चाहिए। इसके लिए छत पर एक नुकीली धातु की छड़ लगाते हैं, जिसे लाइटनिंग रॉड कहते हैं।",
+   "en": "First, we need a designated interception point for lightning. So we install a pointed metal rod on the roof, called a lightning rod."
+  },
+  {
+   "shot": "conductor",
+   "label_hi": "तांबे का डाउन कंडक्टर",
+   "label_en": "COPPER DOWN CONDUCTOR",
+   "hi": "लेकिन बिजली छड़ तक पहुँच गई, तो उसे नीचे ज़मीन तक कौन ले जाएगा? इसके लिए छड़ को एक मोटी तांबे की पट्टी से जोड़ते हैं, जो दीवार के बाहर से नीचे जाती है।",
+   "en": "But the lightning has reached the rod. What will carry the current down to the ground? We connect it to a thick copper conductor running down the outside wall."
+  },
+  {
+   "shot": "earth",
+   "label_hi": "अर्थ इलेक्ट्रोड",
+   "label_en": "EARTH ELECTRODE",
+   "hi": "अब करंट ज़मीन तक तो पहुँच गया, लेकिन उसे धरती में फैलाएँगे कैसे? इसके लिए नीचे एक अर्थ प्लेट या अर्थ इलेक्ट्रोड लगाया जाता है।",
+   "en": "Now the current has reached ground level, but how do we transfer it into the earth? We use a buried earth plate or earth electrode."
+  },
+  {
+   "shot": "danger",
+   "label_hi": "बिना सुरक्षा",
+   "label_en": "WITHOUT PROTECTION",
+   "hi": "अगर यह रास्ता न हो, तो बिजली दीवारों और बिजली के तारों से गुज़र सकती है। इससे शॉर्ट सर्किट, आग और इमारत को भारी नुकसान हो सकता है।",
+   "en": "Without this protection path, lightning can travel through walls and electrical wiring, causing short circuits, fires and serious building damage."
+  },
+  {
+   "shot": "together",
+   "label_hi": "पूरा सुरक्षा सिस्टम",
+   "label_en": "COMPLETE PROTECTION SYSTEM",
+   "hi": "अब देखो, तीनों हिस्से मिलकर कैसे काम करते हैं। बिजली रॉड से टकराती है, तांबे के कंडक्टर से नीचे जाती है और अर्थ इलेक्ट्रोड के ज़रिए धरती में फैल जाती है।",
+   "en": "Now watch how all three parts work together. Lightning is intercepted by the rod, travels down the copper conductor and is transferred into the earth through the earth electrode."
+  },
+  {
+   "shot": "close",
+   "label_hi": "",
+   "label_en": "",
+   "hi": "एक पूरा सुरक्षा सिस्टम, और इमारत को बिजली से बचाने का रास्ता तैयार!",
+   "en": "One complete protection system, providing a safe path for lightning current!"
+  },
+  {
+   "shot": "outro",
+   "label_hi": "",
+   "label_en": "",
+   "hi": "अगले एपिसोड में: कार का एयरबैग कैसे जान बचाता है! ऐसे ही पुर्ज़े खोलते रहने के लिए चैनल को सब्सक्राइब करना मत भूलना!",
+   "en": "Next episode: how a car airbag saves lives! Subscribe to keep opening up machines with Purza!"
+  }
+ ]
+}

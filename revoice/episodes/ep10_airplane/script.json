@@ -1,0 +1,71 @@
+{
+  "episode": "Airplane",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "चार लाख किलो का हवाई जहाज़, ज़मीन से दस किलोमीटर ऊपर, नौ सौ की रफ़्तार से उड़ता है! फिर ये गिरता क्यों नहीं? चलो, पुर्ज़े-पुर्ज़े खोलकर देखते हैं!",
+      "en": "A 400,000 kg airplane flies ten kilometres up at 900 km/h! So why doesn't it fall? Let's open it up, part by part!",
+      "visual": "The jet roars down the runway and lifts off, then cruises above clouds. On-screen counters: '400,000 kg', '10 km', '900 km/h'. Purza looks up in awe, then asks 'why doesn't it fall?'. Scan effect."
+    },
+    {
+      "shot": "wing",
+      "label_hi": "पंख",
+      "label_en": "WING",
+      "hi": "सबसे पहले, पंख। इसका ख़ास आकार हवा को नीचे की तरफ़ मोड़ता है, और ऊपर दबाव कम कर देता है। इससे जहाज़ को ऊपर उठाने वाली ताक़त मिलती है, जिसे लिफ़्ट कहते हैं।",
+      "en": "First, the wing. Its special shape turns air downward and lowers pressure on top. That creates an upward force called lift.",
+      "visual": "Cut-away wing cross-section (airfoil). Streamlines flow over and under; arrows push air downward behind the wing; blue 'low pressure' zone on top. Big green upward arrow 'LIFT'. Label 'WING'. Purza traces the curve with his finger."
+    },
+    {
+      "shot": "engine",
+      "label_hi": "जेट इंजन",
+      "label_en": "JET ENGINE",
+      "hi": "लेकिन लिफ़्ट के लिए तेज़ रफ़्तार चाहिए। जेट इंजन आगे से हवा खींचकर, ईंधन के साथ जलाकर, पीछे ज़ोर से फेंकता है, और जहाज़ आगे भागता है।",
+      "en": "But lift needs speed. The jet engine sucks in air, burns it with fuel, and blasts it backward, pushing the plane forward.",
+      "visual": "X-ray jet engine: fan blades spin, air sucked in, compressor, orange combustion flame, hot exhaust blasts out the back. Arrow 'THRUST' forward. Label 'JET ENGINE'."
+    },
+    {
+      "shot": "flaps",
+      "label_hi": "फ़्लैप्स",
+      "label_en": "FLAPS",
+      "hi": "उड़ान भरते और उतरते वक़्त रफ़्तार कम होती है। तब पंखों के पीछे फ़्लैप्स बाहर निकलते हैं, जो पंख को बड़ा बनाकर ज़्यादा लिफ़्ट देते हैं।",
+      "en": "At take-off and landing the speed is low. Flaps slide out from the wings, making them bigger for extra lift.",
+      "visual": "Close on the trailing edge: flaps slide out and down on rails during a slow approach; the wing outline grows, lift arrow gets bigger. Label 'FLAPS'."
+    },
+    {
+      "shot": "danger",
+      "label_hi": "ख़तरा: स्टॉल",
+      "label_en": "DANGER: STALL",
+      "hi": "लेकिन अगर जहाज़ की नाक बहुत ज़्यादा ऊपर उठ जाए, तो पंख के ऊपर हवा का बहाव टूट जाता है, लिफ़्ट अचानक ख़त्म, और जहाज़ नीचे गिरने लगता है। इसे स्टॉल कहते हैं!",
+      "en": "But if the nose pitches up too far, airflow over the wing breaks away, lift suddenly vanishes, and the plane starts to drop. That's a stall!",
+      "visual": "Red tint: the nose pitches up too steeply; streamlines over the wing break into swirling turbulence, the lift arrow shrinks to nothing, plane sinks. Label 'DANGER: STALL'. Purza grips his cap in fear."
+    },
+    {
+      "shot": "warning",
+      "label_hi": "स्टॉल चेतावनी",
+      "label_en": "STALL WARNING",
+      "hi": "इसीलिए जहाज़ में स्टॉल चेतावनी होती है। ख़तरा आते ही अलार्म बजता है और पायलट का कंट्रोल कॉलम ज़ोर से हिलने लगता है।",
+      "en": "That's why planes have a stall warning. An alarm sounds and the pilot's control column starts shaking hard.",
+      "visual": "Cockpit: red STALL light flashes, alarm wave icon, the control column shakes. Label 'STALL WARNING'."
+    },
+    {
+      "shot": "recover",
+      "label_hi": "नाक नीचे, ताक़त ज़्यादा",
+      "label_en": "NOSE DOWN, MORE POWER",
+      "hi": "पायलट नाक थोड़ी नीचे करते हैं और इंजन की ताक़त बढ़ाते हैं, हवा फिर से पंख पर बहने लगती है। पंख, इंजन, फ़्लैप्स और चेतावनी, मिलकर जहाज़ को आसमान में रखते हैं!",
+      "en": "Pilots lower the nose and add power, and air flows over the wing again. Wings, engines, flaps and warnings keep the plane in the sky together!",
+      "visual": "Pilot pushes the column forward and throttles up; nose lowers, smooth streamlines reattach, lift arrow returns green. Wing, engine, flaps and warning light up with ✓. Purza salutes."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगले एपिसोड में: गैस सिलेंडर में गैस इतनी कैसे भरी रहती है! ये वीडियो उस दोस्त को भेजो जो पहली बार फ़्लाइट लेने वाला है, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next episode: how does so much gas fit in an LPG cylinder? Send this to a friend about to fly for the first time, and subscribe!",
+      "visual": "End card: a gas cylinder silhouette for next episode. Share arrow ('send to a friend flying soon'), subscribe click, Purza waves from a plane window."
+    }
+  ],
+  "set": "SET: A busy airport at golden hour: runway lights, a big twin-engine passenger jet in white/green livery, terminal glass in the background; later shots at cruising altitude above clouds. Purza in a small pilot cap."
+}

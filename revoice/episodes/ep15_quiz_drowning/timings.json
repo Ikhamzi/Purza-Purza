@@ -1,0 +1,26 @@
+{
+  "total": 36.429,
+  "sentences": [
+    {
+      "start": 0.0,
+      "end": 7.04
+    },
+    {
+      "start": 7.29,
+      "end": 14.245
+    },
+    {
+      "start": 14.495,
+      "end": 21.279
+    },
+    {
+      "start": 21.529,
+      "end": 27.566
+    },
+    {
+      "start": 27.816,
+      "end": 36.179
+    }
+  ],
+  "voice": "kokoro hf_alpha"
+}

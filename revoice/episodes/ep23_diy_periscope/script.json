@@ -1,0 +1,55 @@
+{
+  "episode": "DIY: periscope",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "दीवार के पीछे छिपकर, बिना सिर निकाले देखना है? चलो, Purza के साथ पेरिस्कोप बनाते हैं!",
+      "en": "Want to see over a wall without peeking out? Let's build a periscope with Purza!",
+      "visual": "Purza hides behind the wall and peeks with a periscope, spotting a cat on the other side. Title 'Purza बनाओ: PERISCOPE'."
+    },
+    {
+      "shot": "step_1",
+      "label_hi": "स्टेप 1: लंबी नली",
+      "label_en": "STEP 1: LONG TUBE",
+      "hi": "दो जूस के ख़ाली डिब्बे लो, उनका ऊपर का हिस्सा काटो, और टेप से जोड़कर एक लंबी नली बना लो।",
+      "en": "Take two empty juice cartons, cut off their tops and tape them together into one long tube.",
+      "visual": "Carton tops cut, taped into one long tube. 'STEP 1: LONG TUBE'."
+    },
+    {
+      "shot": "step_2",
+      "label_hi": "स्टेप 2: दो खिड़कियाँ",
+      "label_en": "STEP 2: TWO WINDOWS",
+      "hi": "नली के ऊपर सामने की तरफ़ एक चौकोर खिड़की काटो, और नीचे पीछे की तरफ़ दूसरी।",
+      "en": "Cut a square window at the top on the front, and another at the bottom on the back.",
+      "visual": "Square window cut top-front, another bottom-back. 'STEP 2: TWO WINDOWS'."
+    },
+    {
+      "shot": "step_3",
+      "label_hi": "स्टेप 3: दो शीशे",
+      "label_en": "STEP 3: TWO MIRRORS",
+      "hi": "दोनों खिड़कियों के अंदर छोटे शीशे तिरछे, यानी पैंतालीस डिग्री पर चिपकाओ, ताकि दोनों एक-दूसरे की तरफ़ देखें।",
+      "en": "Fix a small mirror inside each window at a 45-degree slant, facing each other.",
+      "visual": "Mirrors glued at 45° in each window, facing each other, protractor graphic showing 45°. 'STEP 3: TWO MIRRORS'."
+    },
+    {
+      "shot": "science",
+      "label_hi": "साइंस",
+      "label_en": "THE SCIENCE",
+      "hi": "ऊपर से आई रोशनी पहले शीशे से टकराकर नीचे मुड़ती है, फिर दूसरे शीशे से तुम्हारी आँख तक। पनडुब्बियाँ भी पहले ऐसे ही देखती थीं!",
+      "en": "Light from above bounces off the first mirror down the tube, then off the second into your eye. Submarines used to look out the same way!",
+      "visual": "Light ray animation: enters top window, bounces off mirror 1 down, off mirror 2 into the eye. A submarine silhouette with periscope echoes it. Label 'THE SCIENCE'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगली बार बनाएँगे: गंदे पानी को साफ़ करने वाला फ़िल्टर! बनाओ तो दोस्त को भी भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next build: a filter that cleans muddy water! Make it, send it to a friend, and subscribe!",
+      "visual": "Next-build card: a water filter. Share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: Backyard with a low brick wall, craft table with two empty juice cartons, scissors, tape, two small mirrors. Purza crouched behind the wall."
+}

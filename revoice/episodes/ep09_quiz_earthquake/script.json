@@ -1,0 +1,47 @@
+{
+  "episode": "Quiz: earthquake",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अचानक भूकंप! तुम घर के अंदर हो। बाहर भागोगे, या मज़बूत मेज़ के नीचे छिपोगे? पहले कमेंट में जवाब लिखो!",
+      "en": "Earthquake! You're indoors. Run outside, or hide under a strong table? Comment your answer first!",
+      "visual": "The room starts shaking: fan swings, clock tilts, dust falls. Purza wobbles. Split choice: 'A: RUN OUTSIDE' (door glows) vs 'B: UNDER TABLE' (table glows). Comment bubble icon."
+    },
+    {
+      "shot": "run",
+      "label_hi": "भागना: ख़तरा!",
+      "label_en": "RUNNING: DANGER",
+      "hi": "हिलते फ़र्श पर भागोगे तो गिर सकते हो, और सीढ़ियों या दरवाज़े पर गिरती चीज़ें, शीशे और ईंटें चोट दे सकती हैं।",
+      "en": "Running on a shaking floor can make you fall, and falling glass and bricks near stairs and doors can hurt you.",
+      "visual": "A mannequin runs toward the door; the floor shakes, it stumbles; glass from the window and bricks near the stairwell fall (stop just before impact). Red tint, label 'RUNNING: DANGER'."
+    },
+    {
+      "shot": "table",
+      "label_hi": "झुको, छिपो, पकड़ो",
+      "label_en": "DROP, COVER, HOLD ON",
+      "hi": "सही तरीका है: नीचे झुको, मज़बूत मेज़ के नीचे छिपो, और उसका पाया पकड़े रहो। खिड़कियों से दूर रहो।",
+      "en": "The right way: drop down, take cover under a strong table, and hold on to its leg. Stay away from windows.",
+      "visual": "Purza demonstrates in three beats: drops to knees, crawls under the table, grabs a table leg. Big icons 'DROP • COVER • HOLD ON'. A falling book bounces off the tabletop. Window glows red with 'stay away'."
+    },
+    {
+      "shot": "after",
+      "label_hi": "झटके रुकने के बाद",
+      "label_en": "AFTER THE SHAKING",
+      "hi": "जब झटके पूरी तरह रुक जाएँ, तब आराम से बाहर खुली जगह पर जाओ, और लिफ़्ट का इस्तेमाल बिल्कुल मत करो।",
+      "en": "Once the shaking fully stops, calmly go out to an open space, and never use the lift.",
+      "visual": "Shaking stops, dust settles. Purza walks calmly out to an open park; a lift door gets a big red ✗ with 'NO LIFT'. Label 'AFTER THE SHAKING'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "तो सही जवाब है, मज़बूत मेज़ के नीचे! ये वीडियो अपनी फ़ैमिली को भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "So the right answer is under a strong table! Send this to your family, and don't forget to subscribe!",
+      "visual": "'✓ UNDER TABLE' stamp. Purza thumbs-up from under the table, share-arrow flies out, subscribe click."
+    }
+  ],
+  "set": "SET: A family living room in an Indian apartment: sofa, strong wooden dining table, glass window, ceiling fan, wall clock, bookshelf. Warm daylight that turns shaky and dusty during the quake."
+}

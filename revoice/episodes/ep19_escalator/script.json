@@ -1,0 +1,71 @@
+{
+  "episode": "Escalator",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "एस्केलेटर की सीढ़ियाँ ऊपर पहुँचकर ज़मीन में गायब हो जाती हैं! अगर वहाँ जूते का फीता फँस जाए तो? चलो, पुर्ज़े-पुर्ज़े खोलकर देखते हैं!",
+      "en": "Escalator steps vanish into the floor at the top! What if a shoelace gets caught there? Let's open it up, part by part!",
+      "visual": "Steps rise and vanish into the floor at the top; a loose shoelace dangles near the edge. Purza gulps. Scan transition."
+    },
+    {
+      "shot": "steps",
+      "label_hi": "सीढ़ियाँ और चेन",
+      "label_en": "STEPS AND CHAIN",
+      "hi": "सबसे पहले, सीढ़ियाँ। ये एक लंबी चेन से जुड़ी होती हैं, जो एक गोल लूप में घूमती है। ऊपर पहुँचकर सीढ़ियाँ नीचे मुड़कर वापस चली जाती हैं।",
+      "en": "First, the steps. They're attached to a long chain that runs in a loop. At the top, the steps fold under and travel back down.",
+      "visual": "X-ray side view: steps on a long chain loop folding under at the top and returning below. Label 'STEPS AND CHAIN'."
+    },
+    {
+      "shot": "motor",
+      "label_hi": "मोटर और गियर",
+      "label_en": "MOTOR AND GEARS",
+      "hi": "ऊपर छिपी बड़ी मोटर, गियर के ज़रिए चेन को घुमाती है, और हर सीढ़ी एक जैसी धीमी रफ़्तार से चलती है।",
+      "en": "A big hidden motor at the top turns the chain through gears, so every step moves at the same gentle speed.",
+      "visual": "Hidden machine room: motor, gearbox and drive sprocket turning the chain. Label 'MOTOR AND GEARS'."
+    },
+    {
+      "shot": "handrail",
+      "label_hi": "रेलिंग",
+      "label_en": "HANDRAIL",
+      "hi": "रबर की रेलिंग भी सीढ़ियों के साथ बिल्कुल उसी रफ़्तार से चलती है, ताकि पकड़कर खड़े होने में संतुलन बना रहे।",
+      "en": "The rubber handrail moves at exactly the same speed as the steps, so holding it keeps you balanced.",
+      "visual": "The handrail loop moving in sync with the steps (matching speed arrows). Label 'HANDRAIL'."
+    },
+    {
+      "shot": "danger",
+      "label_hi": "ख़तरा: फँसना",
+      "label_en": "DANGER: GETTING CAUGHT",
+      "hi": "लेकिन ढीले फीते, चप्पल या कपड़े, सीढ़ी के किनारे या ऊपर की कंघी वाली प्लेट में फँस सकते हैं, और पैर खिंच सकता है!",
+      "en": "But loose laces, slippers or clothes can get caught at the step edges or the comb plate at the top, pulling your foot in!",
+      "visual": "Red tint: slow motion lace and slipper edge drawn toward the comb plate gap (cut before trapping). Label 'DANGER: GETTING CAUGHT'."
+    },
+    {
+      "shot": "comb",
+      "label_hi": "कंघी प्लेट और स्विच",
+      "label_en": "COMB PLATE SWITCH",
+      "hi": "इसीलिए ऊपर-नीचे कंघी जैसी प्लेट होती है, जिसके दाँत सीढ़ी की खाँचों में फिट होते हैं। कुछ भी अटके, तो सेफ़्टी स्विच एस्केलेटर रोक देता है।",
+      "en": "That's why there's a comb plate whose teeth fit the step grooves. If anything jams, a safety switch stops the escalator.",
+      "visual": "Macro of comb teeth meshing into step grooves; an object jams and a safety switch trips, the escalator halts. Label 'COMB PLATE SWITCH'."
+    },
+    {
+      "shot": "stop",
+      "label_hi": "लाल बटन और पीली लाइन",
+      "label_en": "RED STOP, YELLOW LINES",
+      "hi": "ऊपर और नीचे लाल इमरजेंसी बटन होता है, और सीढ़ियों पर पीली लाइनें बताती हैं कि पैर कहाँ नहीं रखना। कंघी, स्विच, बटन और लाइनें, मिलकर हमें बचाते हैं!",
+      "en": "Red emergency stop buttons sit at the top and bottom, and yellow lines show where not to step. Comb, switch, button and lines keep us safe together!",
+      "visual": "Red emergency stop buttons at top and bottom pulse; yellow edge lines glow. All parts get ✓. Purza ties his laces and gives thumbs-up."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगले एपिसोड में: आग बुझाने वाला सिलेंडर कैसे काम करता है! ये वीडियो उस दोस्त को भेजो जो मॉल में एस्केलेटर पर दौड़ता है, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next episode: how does a fire extinguisher work? Send this to the friend who runs on mall escalators, and subscribe!",
+      "visual": "End card: fire extinguisher silhouette for next episode. Share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: A modern shopping mall, polished floors, glass railings, a long escalator with steel steps and black handrails. Purza riding up."
+}

@@ -1,0 +1,55 @@
+{
+  "episode": "DIY: needle compass",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "एक सुई और कटोरी भर पानी से, दिशा पता करोगे? चलो, Purza के साथ बनाते हैं!",
+      "en": "Find directions with just a needle and a bowl of water? Let's build it with Purza!",
+      "visual": "The needle floats and swings to point north; a big 'N' glows. Title 'Purza बनाओ: COMPASS'."
+    },
+    {
+      "shot": "step_1",
+      "label_hi": "स्टेप 1: सुई को चुंबक बनाओ",
+      "label_en": "STEP 1: MAGNETISE",
+      "hi": "किसी बड़े की मदद से, एक सुई को चुंबक पर एक ही दिशा में तीस बार रगड़ो। अब सुई ख़ुद छोटा चुंबक बन गई!",
+      "en": "With an adult's help, stroke a needle along a magnet thirty times in one direction. Now the needle is a tiny magnet!",
+      "visual": "An adult's hand strokes the needle along the magnet in one direction with a counter 1→30. Little magnetic domains line up inside the needle. 'STEP 1: MAGNETISE'."
+    },
+    {
+      "shot": "step_2",
+      "label_hi": "स्टेप 2: तैरती पत्ती",
+      "label_en": "STEP 2: FLOAT IT",
+      "hi": "एक कटोरी में पानी भरो, उसमें एक छोटी पत्ती या बोतल का ढक्कन तैराओ, और सुई को उसके ऊपर रख दो।",
+      "en": "Fill a bowl with water, float a small leaf or bottle cap on it, and lay the needle on top.",
+      "visual": "A leaf floats on the water; the needle is laid on it. 'STEP 2: FLOAT IT'."
+    },
+    {
+      "shot": "step_3",
+      "label_hi": "स्टेप 3: देखो",
+      "label_en": "STEP 3: WATCH",
+      "hi": "कुछ ही सेकंड में सुई ख़ुद घूमकर रुक जाएगी, उत्तर और दक्षिण की तरफ़!",
+      "en": "In a few seconds the needle turns by itself and settles, pointing north and south!",
+      "visual": "The leaf rotates and settles; arrows to N and S. 'STEP 3: WATCH'."
+    },
+    {
+      "shot": "science",
+      "label_hi": "साइंस",
+      "label_en": "THE SCIENCE",
+      "hi": "हमारी पूरी धरती एक बहुत बड़े चुंबक जैसी है। छोटा चुंबक बनी सुई, धरती के चुंबकीय खिंचाव के साथ लाइन में आ जाती है।",
+      "en": "Our whole Earth acts like a giant magnet. The magnetised needle lines up with Earth's magnetic pull.",
+      "visual": "Zoom out to a globe with magnetic field lines from pole to pole; the tiny needle lines up with them. Label 'THE SCIENCE'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगली बार बनाएँगे: दीवार के पीछे देखने वाला पेरिस्कोप! बनाओ तो दोस्त को भी भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next build: a periscope to see around walls! Make it, send it to a friend, and subscribe!",
+      "visual": "Next-build card: a periscope. Share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: A garden table on a sunny day with a glass bowl of water, a bar magnet, a sewing needle, a small leaf. A cardboard N/S/E/W sign. Purza with goggles and an adult's hand helping."
+}

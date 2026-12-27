@@ -1,0 +1,47 @@
+{
+  "episode": "Quiz: phone under pillow",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "रात को फ़ोन चार्ज पर लगाकर तकिए के नीचे रखते हो? ठीक है, या ख़तरनाक? पहले कमेंट में जवाब लिखो!",
+      "en": "Charging your phone under your pillow at night? Fine, or dangerous? Comment your answer first!",
+      "visual": "Close on the charging cable disappearing under the pillow. Split choice 'A: FINE' vs 'B: DANGEROUS'. Comment bubble."
+    },
+    {
+      "shot": "heat",
+      "label_hi": "गर्मी फँस जाती है",
+      "label_en": "TRAPPED HEAT",
+      "hi": "चार्ज होते वक़्त फ़ोन गर्म होता है। तकिए के नीचे गर्मी बाहर नहीं निकल पाती, और बैटरी ज़्यादा गर्म हो जाती है।",
+      "en": "A charging phone gets warm. Under a pillow the heat can't escape, and the battery overheats.",
+      "visual": "Thermal-camera view: the phone glows yellow then orange; heat waves are trapped by the pillow. Label 'TRAPPED HEAT'."
+    },
+    {
+      "shot": "danger",
+      "label_hi": "ख़तरा: आग",
+      "label_en": "DANGER: FIRE",
+      "hi": "बहुत ज़्यादा गर्मी से बैटरी फूल सकती है, और कुछ मामलों में धुआँ या आग भी पकड़ सकती है, वो भी सोते वक़्त!",
+      "en": "Too much heat can make the battery swell, and in some cases smoke or catch fire, while you sleep!",
+      "visual": "Red tint: the battery X-ray swells; a little smoke wisp rises from under the pillow (cut before flames) while the sleeper is unaware. Label 'DANGER: FIRE'."
+    },
+    {
+      "shot": "safe",
+      "label_hi": "सही तरीका",
+      "label_en": "THE SAFE WAY",
+      "hi": "फ़ोन को सख़्त मेज़ पर, खुली हवा में चार्ज करो, और हमेशा अच्छा, असली चार्जर इस्तेमाल करो।",
+      "en": "Charge your phone on a hard table in open air, and always use a good, genuine charger.",
+      "visual": "The phone moves onto the hard side table; thermal view turns cool blue; a genuine charger gets ✓, a cheap one ✗. Label 'THE SAFE WAY'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "तो सही जवाब है, ख़तरनाक! ये वीडियो उस दोस्त को भेजो जो फ़ोन लेकर सोता है, और सब्सक्राइब करना मत भूलना!",
+      "en": "So the right answer is: dangerous! Send this to the friend who sleeps with their phone, and subscribe!",
+      "visual": "'✓ DANGEROUS' stamp, share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: Kid's bedroom at night, bed with pillow, phone on a charger cable going under the pillow, side table. Blue night light."
+}

@@ -1,0 +1,63 @@
+{
+  "episode": "DIY: balloon car",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "गुब्बारे से चलने वाली कार, बिना बैटरी, बिना मोटर! चलो, Purza के साथ बनाते हैं!",
+      "en": "A car powered by a balloon, no battery, no motor! Let's build it with Purza!",
+      "visual": "A balloon car zooms across the floor past Purza. Title 'Purza बनाओ: BALLOON CAR'."
+    },
+    {
+      "shot": "step_1",
+      "label_hi": "स्टेप 1: बॉडी",
+      "label_en": "STEP 1: BODY",
+      "hi": "एक छोटा गत्ता लो। उसके नीचे दो स्ट्रॉ टेप से चिपकाओ, एक आगे और एक पीछे।",
+      "en": "Take a small piece of cardboard and tape two straws underneath, one at the front and one at the back.",
+      "visual": "Two straws taped across the underside of the cardboard. 'STEP 1: BODY'."
+    },
+    {
+      "shot": "step_2",
+      "label_hi": "स्टेप 2: पहिए",
+      "label_en": "STEP 2: WHEELS",
+      "hi": "स्ट्रॉ के अंदर लकड़ी की सींक डालो, और दोनों सिरों पर बोतल के ढक्कन के पहिए लगा दो। पहिए आराम से घूमने चाहिए।",
+      "en": "Push wooden skewers through the straws and fit bottle-cap wheels on both ends. They must spin freely.",
+      "visual": "Skewers slide through the straws; bottle caps pressed on the ends; a wheel spins freely. 'STEP 2: WHEELS'."
+    },
+    {
+      "shot": "step_3",
+      "label_hi": "स्टेप 3: गुब्बारा",
+      "label_en": "STEP 3: BALLOON",
+      "hi": "एक और स्ट्रॉ में गुब्बारा कसकर बाँधो, और उसे कार के ऊपर ऐसे चिपकाओ कि स्ट्रॉ का मुँह पीछे की तरफ़ हो।",
+      "en": "Tie a balloon tightly onto another straw and tape it on top of the car with the straw pointing backward.",
+      "visual": "Balloon tied to a straw, taped on top with the straw pointing backward. 'STEP 3: BALLOON'."
+    },
+    {
+      "shot": "step_4",
+      "label_hi": "स्टेप 4: चलाओ",
+      "label_en": "STEP 4: GO!",
+      "hi": "स्ट्रॉ से गुब्बारा फुलाओ, उँगली से मुँह बंद करो, कार ज़मीन पर रखो, और छोड़ दो!",
+      "en": "Blow up the balloon through the straw, pinch it shut, put the car down, and let go!",
+      "visual": "Balloon inflated, pinched, car placed down, released; it races forward. 'STEP 4: GO!'."
+    },
+    {
+      "shot": "science",
+      "label_hi": "साइंस",
+      "label_en": "THE SCIENCE",
+      "hi": "हवा पीछे की तरफ़ ज़ोर से निकलती है, तो कार आगे भागती है। हर धक्के का उल्टा धक्का होता है, यही न्यूटन का तीसरा नियम है, और रॉकेट भी ऐसे ही उड़ते हैं!",
+      "en": "Air rushes out backward, so the car shoots forward. Every push has an equal opposite push. That's Newton's third law, and rockets fly the same way!",
+      "visual": "Slow-mo with arrows: air jet backward (blue), car forward (green), equal and opposite. A rocket launch silhouette echoes it. Label 'NEWTON'S 3RD LAW'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगली बार बनाएँगे: सुई से दिशा बताने वाला कंपास! बनाओ तो दोस्त को भी भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next build: a needle compass that finds directions! Make it, send it to a friend, and subscribe!",
+      "visual": "Next-build card: a needle compass. Share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: Living room floor with a smooth tiled surface, cardboard, straws, wooden skewers, bottle caps, tape, balloon. Purza with goggles."
+}

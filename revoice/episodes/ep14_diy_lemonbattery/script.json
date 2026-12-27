@@ -1,0 +1,55 @@
+{
+  "episode": "DIY: lemon battery",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "नींबू से बल्ब जलाओगे? सच में! चलो, Purza के साथ बनाते हैं!",
+      "en": "Light a bulb with lemons? Really! Let's build it with Purza!",
+      "visual": "A row of lemons connected by wires; the LED lights up with a glow. Purza's jaw drops. Title 'Purza बनाओ: LEMON BATTERY'."
+    },
+    {
+      "shot": "step_1",
+      "label_hi": "स्टेप 1: नींबू तैयार",
+      "label_en": "STEP 1: PREPARE LEMONS",
+      "hi": "चार नींबू लो, और हर एक को मेज़ पर हल्का दबाकर घुमाओ, ताकि अंदर का रस बाहर आने को तैयार हो जाए।",
+      "en": "Take four lemons and roll each one on the table to get the juice flowing inside.",
+      "visual": "Four lemons rolled under a palm on the table. 'STEP 1: PREPARE LEMONS'."
+    },
+    {
+      "shot": "step_2",
+      "label_hi": "स्टेप 2: दो धातुएँ",
+      "label_en": "STEP 2: TWO METALS",
+      "hi": "हर नींबू में एक तरफ़ ताँबे का तार, और दूसरी तरफ़ जस्ते वाली कील गाड़ दो। दोनों एक-दूसरे को छूने नहीं चाहिए।",
+      "en": "In each lemon, push a copper wire on one side and a zinc-coated nail on the other. They must not touch.",
+      "visual": "Copper wire pushed in one side, zinc nail in the other on each lemon, with a gap. Labels 'COPPER' (orange) and 'ZINC' (grey). 'STEP 2: TWO METALS'."
+    },
+    {
+      "shot": "step_3",
+      "label_hi": "स्टेप 3: जोड़ो",
+      "label_en": "STEP 3: CONNECT",
+      "hi": "अब एक नींबू की कील को अगले नींबू के ताँबे से तार से जोड़ो। आख़िर में बचे दोनों सिरों पर छोटी एलईडी लगा दो!",
+      "en": "Now wire each lemon's nail to the next lemon's copper. Connect the two free ends to a small LED!",
+      "visual": "Wires link each nail to the next lemon's copper in a chain; end clips attach to the LED, which lights. 'STEP 3: CONNECT'."
+    },
+    {
+      "shot": "science",
+      "label_hi": "साइंस",
+      "label_en": "THE SCIENCE",
+      "hi": "नींबू का खट्टा रस, जस्ता और ताँबे के बीच रासायनिक क्रिया करता है, और इलेक्ट्रॉन तार में बहने लगते हैं। यही बिजली है!",
+      "en": "The sour lemon juice makes zinc and copper react, and electrons start flowing through the wire. That's electricity!",
+      "visual": "Inside-lemon X-ray: tiny electrons (blue dots) leave the zinc, travel through the wire, light the LED and return to the copper. Label 'THE SCIENCE'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगली बार बनाएँगे: गुब्बारे से चलने वाली कार! बनाओ तो दोस्त को भी भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next build: a balloon-powered car! Make it, send it to a friend, and subscribe!",
+      "visual": "Next-build card: a balloon car. Share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: Kitchen table with a bowl of lemons, copper wires, zinc-coated nails, crocodile-clip wires, a small LED. Afternoon light. Purza with goggles."
+}

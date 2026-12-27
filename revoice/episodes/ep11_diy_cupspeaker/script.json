@@ -1,0 +1,55 @@
+{
+  "episode": "DIY: paper cup speaker",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "बिना बिजली, बिना ब्लूटूथ, फ़ोन की आवाज़ दोगुनी? चलो, Purza के साथ बनाते हैं!",
+      "en": "Double your phone's sound with no electricity and no Bluetooth? Let's build it with Purza!",
+      "visual": "Phone plays music with small sound waves; then the cup speaker appears and the waves get much bigger. Title 'Purza बनाओ: CUP SPEAKER'."
+    },
+    {
+      "shot": "step_1",
+      "label_hi": "स्टेप 1: नली में छेद",
+      "label_en": "STEP 1: SLOT THE TUBE",
+      "hi": "टॉयलेट पेपर की गत्ते वाली नली लो, और बीच में फ़ोन के नीचे वाले हिस्से जितना लंबा कट लगाओ।",
+      "en": "Take a cardboard toilet-paper tube and cut a slot in the middle as wide as the bottom of your phone.",
+      "visual": "Pencil traces the phone's bottom outline on the tube; scissors cut a slot. 'STEP 1: SLOT THE TUBE'."
+    },
+    {
+      "shot": "step_2",
+      "label_hi": "स्टेप 2: दो कप",
+      "label_en": "STEP 2: TWO CUPS",
+      "hi": "अब दो पेपर कप लो, दोनों की साइड में गोल छेद करो, और नली के दोनों सिरे उनमें घुसा दो।",
+      "en": "Now take two paper cups, cut a round hole in the side of each, and push the tube's ends into them.",
+      "visual": "Circles traced on the side of each cup, holes cut, tube ends pushed in. 'STEP 2: TWO CUPS'."
+    },
+    {
+      "shot": "step_3",
+      "label_hi": "स्टेप 3: फ़ोन लगाओ",
+      "label_en": "STEP 3: INSERT PHONE",
+      "hi": "फ़ोन को कट में ऐसे लगाओ कि उसका स्पीकर नली के अंदर रहे, और गाना चला दो!",
+      "en": "Slide the phone into the slot so its speaker sits inside the tube, and play a song!",
+      "visual": "Phone slides into the slot speaker-first; music starts; Purza dances. 'STEP 3: INSERT PHONE'."
+    },
+    {
+      "shot": "science",
+      "label_hi": "साइंस",
+      "label_en": "THE SCIENCE",
+      "hi": "आवाज़ हवा की लहरें होती हैं। नली इन लहरों को बिखरने नहीं देती, और कप उन्हें एक दिशा में फैलाकर ज़्यादा ज़ोर से हमारे कानों तक पहुँचाते हैं।",
+      "en": "Sound is waves in the air. The tube stops them spreading out, and the cups push them in one direction, louder, to our ears.",
+      "visual": "X-ray cutaway: sound waves from the speaker travel through the tube and burst out of the cups as large waves toward an ear. Label 'THE SCIENCE'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगली बार बनाएँगे: नींबू से जलने वाला बल्ब! बनाओ तो दोस्त को भी भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next build: a bulb powered by lemons! Make it, send it to a friend, and subscribe!",
+      "visual": "Next-build card: lemons and a glowing LED. Share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: Bright kid's bedroom desk, morning light; props: cardboard toilet-paper tube, two paper cups, scissors, pencil, phone. Purza with goggles."
+}

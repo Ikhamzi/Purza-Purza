@@ -1,0 +1,47 @@
+{
+  "episode": "Quiz: friend in the water",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "तुम्हारा दोस्त गहरे पानी में डूब रहा है! तुरंत कूदोगे, या कुछ और करोगे? पहले कमेंट में जवाब लिखो!",
+      "en": "Your friend is drowning in deep water! Jump in right away, or do something else? Comment your answer first!",
+      "visual": "Wide: the friend splashing in deep water, Purza on the edge. Split choice 'A: JUMP IN' vs 'B: THROW SOMETHING'. Comment bubble."
+    },
+    {
+      "shot": "jump",
+      "label_hi": "कूदना: दोनों पर ख़तरा",
+      "label_en": "JUMPING: DOUBLE DANGER",
+      "hi": "डूबता इंसान डर से बचाने वाले को पकड़कर नीचे खींच लेता है। ऐसे में दो लोग ख़तरे में पड़ जाते हैं।",
+      "en": "A drowning person grabs their rescuer in panic and pulls them under. Then two people are in danger.",
+      "visual": "Illustrated sequence: a rescuer swims out, the panicking friend grabs on, both sink lower (stylised, cut before going under). Red tint, label 'JUMPING: DOUBLE DANGER'."
+    },
+    {
+      "shot": "throw",
+      "label_hi": "फेंको, मत कूदो",
+      "label_en": "THROW, DON'T GO",
+      "hi": "सही तरीका: किनारे पर रहो, और तैरने वाली कोई चीज़ फेंको, जैसे रस्सी, ट्यूब, या ख़ाली बंद बोतल।",
+      "en": "The right way: stay on the edge and throw something that floats, like a rope, a tube or an empty closed bottle.",
+      "visual": "Purza stays on the edge and throws the rope; then the empty bottle and a tube float to the friend, who grabs them. Green glow, label 'THROW, DON'T GO'."
+    },
+    {
+      "shot": "shout",
+      "label_hi": "ज़ोर से मदद बुलाओ",
+      "label_en": "SHOUT FOR HELP",
+      "hi": "साथ में ज़ोर से चिल्लाकर बड़ों को बुलाओ, और दोस्त से कहो कि पीठ के बल लेटकर तैरता रहे।",
+      "en": "At the same time, shout for adults, and tell your friend to float on their back.",
+      "visual": "Purza shouts with sound-wave rings; two adults run in. The friend floats on their back. Label 'SHOUT FOR HELP'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "तो सही जवाब है, कूदो मत, फेंको! ये वीडियो उन दोस्तों को भेजो जो नदी या पूल में जाते हैं, और सब्सक्राइब करना मत भूलना!",
+      "en": "So the right answer: don't jump, throw! Send this to friends who go to rivers or pools, and subscribe!",
+      "visual": "'✓ THROW' stamp, share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: A calm village pond with a concrete edge, reeds, a coiled rope and an empty water bottle lying nearby, late afternoon. A cartoon friend character struggling mid-water (shown gently, no distress close-ups)."
+}

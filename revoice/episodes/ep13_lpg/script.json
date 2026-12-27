@@ -1,0 +1,71 @@
+{
+  "episode": "LPG cylinder",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "रसोई के सिलेंडर में चौदह किलो गैस, दबाकर तरल बना दी जाती है! फिर ये रसोई में फटता क्यों नहीं? चलो, पुर्ज़े-पुर्ज़े खोलकर देखते हैं!",
+      "en": "A kitchen cylinder holds fourteen kilos of gas squeezed into liquid! So why doesn't it blow up in the kitchen? Let's open it up, part by part!",
+      "visual": "Slow push-in on the cylinder; X-ray shows liquid LPG sloshing at the bottom with gas above. Counter '14 kg'. Purza taps the cylinder curiously. Scan transition."
+    },
+    {
+      "shot": "body",
+      "label_hi": "मोटी स्टील बॉडी",
+      "label_en": "THICK STEEL BODY",
+      "hi": "सबसे पहले, बॉडी। ये मोटे स्टील की बनी होती है, और गोल आकार की, ताकि अंदर का दबाव हर तरफ़ बराबर बँट जाए।",
+      "en": "First, the body. It's thick steel and rounded, so the pressure inside spreads evenly in every direction.",
+      "visual": "Cutaway of the thick steel wall; pressure arrows push evenly outward in every direction on the round shape. Label 'THICK STEEL BODY'."
+    },
+    {
+      "shot": "valve",
+      "label_hi": "वाल्व",
+      "label_en": "VALVE",
+      "hi": "ऊपर लगा वाल्व सिलेंडर को कसकर बंद रखता है। रेगुलेटर लगाकर खोलते ही, तरल फिर से गैस बनकर बाहर आने लगता है।",
+      "en": "The valve on top keeps the cylinder tightly shut. Open it with the regulator, and the liquid turns back into gas and flows out.",
+      "visual": "Macro of the top valve; X-ray shows the valve closed, then the regulator clicks on and opens it; liquid turns to gas bubbles rising. Label 'VALVE'."
+    },
+    {
+      "shot": "regulator",
+      "label_hi": "रेगुलेटर",
+      "label_en": "REGULATOR",
+      "hi": "रेगुलेटर तेज़ दबाव को धीमा करके, चूल्हे तक बिल्कुल हल्के दबाव वाली गैस भेजता है, ताकि लौ स्थिर जले।",
+      "en": "The regulator turns the high pressure down, sending gentle low-pressure gas to the stove for a steady flame.",
+      "visual": "Regulator cutaway: fast high-pressure gas enters, a diaphragm and spring calm it, gentle gas flows down the hose to a steady blue flame. Label 'REGULATOR'."
+    },
+    {
+      "shot": "danger",
+      "label_hi": "ख़तरा: लीक",
+      "label_en": "DANGER: LEAK",
+      "hi": "लेकिन अगर पाइप या वाल्व से गैस लीक हो जाए, तो गैस हवा से भारी होने के कारण फ़र्श पर जमा होती है, और एक चिंगारी से आग लग सकती है!",
+      "en": "But if gas leaks from the pipe or valve, it's heavier than air, so it collects on the floor, and one spark can start a fire!",
+      "visual": "Red tint: a crack in the hose leaks a translucent gas cloud that sinks and spreads across the floor; a spark icon near a switch flashes (cut away before fire). Label 'DANGER: LEAK'."
+    },
+    {
+      "shot": "smell",
+      "label_hi": "गंध मिलाई जाती है",
+      "label_en": "ADDED SMELL",
+      "hi": "असल में ये गैस बिना गंध की होती है! इसीलिए इसमें तेज़ बदबू वाला केमिकल मिलाया जाता है, ताकि लीक होते ही हमें पता चल जाए।",
+      "en": "This gas actually has no smell! So a strong-smelling chemical is added, so we notice a leak right away.",
+      "visual": "The gas cloud gets a smelly green wave effect; Purza pinches his nose. Label 'ADDED SMELL'."
+    },
+    {
+      "shot": "action",
+      "label_hi": "लीक हो तो क्या करें",
+      "label_en": "IF IT LEAKS",
+      "hi": "गंध आए तो रेगुलेटर बंद करो, खिड़की-दरवाज़े खोलो, और कोई स्विच या माचिस मत जलाओ। मोटी बॉडी, वाल्व, रेगुलेटर और गंध, मिलकर हमें सुरक्षित रखते हैं!",
+      "en": "If you smell it, turn off the regulator, open doors and windows, and don't touch switches or matches. Body, valve, regulator and smell keep us safe together!",
+      "visual": "Purza turns the regulator off, windows and door swing open, a light switch gets a red ✗, matches get a red ✗. Body, valve, regulator and smell light up with ✓."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगले एपिसोड में: पनडुब्बी समुद्र में डूबकर वापस ऊपर कैसे आती है! ये वीडियो अपनी फ़ैमिली को भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next episode: how does a submarine dive and come back up? Send this to your family, and subscribe!",
+      "visual": "End card: a submarine silhouette for next episode. Share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: Indian kitchen corner with a red 14.2 kg LPG cylinder connected by an orange hose to a regulator and a two-burner stove. Warm evening light."
+}

@@ -1,0 +1,47 @@
+{
+  "episode": "Quiz: kadhai oil fire",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "कढ़ाई के तेल में आग लग गई! पानी डालोगे, या ढक्कन से ढकोगे? पहले कमेंट में जवाब लिखो!",
+      "en": "The oil in the kadhai caught fire! Pour water, or cover it with a lid? Comment your answer first!",
+      "visual": "Oil in the kadhai bursts into flames. Purza gasps. Split choice 'A: WATER' (jug) vs 'B: LID'. Comment bubble."
+    },
+    {
+      "shot": "water",
+      "label_hi": "पानी: बहुत बड़ा ख़तरा!",
+      "label_en": "WATER: HUGE DANGER",
+      "hi": "गर्म तेल में पानी पड़ते ही पल भर में भाप बनता है, और जलता हुआ तेल उछलकर आग का बड़ा गोला बना देता है!",
+      "en": "Water hitting hot oil turns to steam instantly, throwing burning oil up into a huge fireball!",
+      "visual": "Slow motion: water poured in (shown from a safe distance) instantly turns to steam and throws a huge fireball upward to the ceiling. Red tint, label 'WATER: HUGE DANGER'. Purza ducks."
+    },
+    {
+      "shot": "lid",
+      "label_hi": "ढक्कन और गैस बंद",
+      "label_en": "LID AND GAS OFF",
+      "hi": "सही तरीका: गैस बंद करो, और धातु का बड़ा ढक्कन ऊपर से रख दो। आग को हवा नहीं मिलेगी, और वो बुझ जाएगी।",
+      "en": "The right way: turn off the gas and place a big metal lid on top. The fire gets no air and goes out.",
+      "visual": "Rewind effect. Hand turns the gas knob off, then slides the big metal lid over the kadhai. The flames die inside; an 'air' arrow is blocked. Green glow, label 'LID AND GAS OFF'."
+    },
+    {
+      "shot": "wait",
+      "label_hi": "ढक्कन मत हटाओ",
+      "label_en": "KEEP IT COVERED",
+      "hi": "ढक्कन को कम से कम पंद्रह मिनट मत हटाओ, जब तक तेल ठंडा न हो जाए। और बच्चे तुरंत किसी बड़े को बुलाएँ।",
+      "en": "Keep the lid on for at least fifteen minutes until the oil cools. And kids, call an adult right away.",
+      "visual": "A 15-minute timer counts on screen while the lid stays on. Purza waves an adult into the kitchen. Label 'KEEP IT COVERED'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "तो सही जवाब है, ढक्कन! ये वीडियो अपनी मम्मी को भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "So the right answer is the lid! Send this to your mom, and don't forget to subscribe!",
+      "visual": "'✓ LID' stamp, share arrow ('send to mom'), subscribe click."
+    }
+  ],
+  "set": "SET: Indian home kitchen at night, steel kadhai on a gas stove, a water jug and a big steel lid on the counter, Purza in a tiny apron. Warm light turning orange when the fire starts."
+}

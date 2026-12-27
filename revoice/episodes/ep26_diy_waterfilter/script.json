@@ -1,0 +1,55 @@
+{
+  "episode": "DIY: water filter",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "गंदा मिट्टी वाला पानी, कुछ ही मिनट में साफ़ दिखने लगे? चलो, Purza के साथ फ़िल्टर बनाते हैं!",
+      "en": "Muddy water that looks clear in minutes? Let's build a filter with Purza!",
+      "visual": "Muddy water poured in at top, clearer water drips into a glass. Title 'Purza बनाओ: WATER FILTER'."
+    },
+    {
+      "shot": "step_1",
+      "label_hi": "स्टेप 1: उल्टी बोतल",
+      "label_en": "STEP 1: UPSIDE-DOWN BOTTLE",
+      "hi": "एक प्लास्टिक बोतल का निचला हिस्सा काटो, उसे उल्टा पकड़ो, और ढक्कन वाले मुँह में रुई या साफ़ कपड़ा ठूँस दो।",
+      "en": "Cut the bottom off a plastic bottle, hold it upside down, and stuff cotton or a clean cloth into the neck.",
+      "visual": "Bottle bottom cut off, held upside down, cotton stuffed into the neck. 'STEP 1: UPSIDE-DOWN BOTTLE'."
+    },
+    {
+      "shot": "step_2",
+      "label_hi": "स्टेप 2: परतें",
+      "label_en": "STEP 2: LAYERS",
+      "hi": "अब ऊपर से परतें डालो: पहले कोयले का चूरा, फिर बारीक रेत, फिर मोटी रेत, और सबसे ऊपर छोटे कंकड़।",
+      "en": "Now add layers: crushed charcoal first, then fine sand, then coarse sand, and small pebbles on top.",
+      "visual": "Layers poured in one by one with labels: CHARCOAL, FINE SAND, COARSE SAND, PEBBLES. 'STEP 2: LAYERS'."
+    },
+    {
+      "shot": "step_3",
+      "label_hi": "स्टेप 3: पानी डालो",
+      "label_en": "STEP 3: POUR",
+      "hi": "नीचे एक गिलास रखो, और ऊपर से धीरे-धीरे गंदा पानी डालो। नीचे टपकता पानी पहले से कहीं साफ़ दिखेगा!",
+      "en": "Put a glass underneath and slowly pour muddy water in. The water dripping out looks much clearer!",
+      "visual": "Muddy water poured slowly; time-lapse of drips filling the glass, much clearer. 'STEP 3: POUR'."
+    },
+    {
+      "shot": "science",
+      "label_hi": "साइंस और चेतावनी",
+      "label_en": "SCIENCE + WARNING",
+      "hi": "हर परत अलग आकार की गंदगी रोकती है, और कोयला कई तरह की गंदगी और बदबू सोख लेता है। पर ध्यान रहे, ये पानी पीने लायक नहीं है, कीटाणु अब भी हो सकते हैं!",
+      "en": "Each layer traps dirt of a different size, and charcoal soaks up many impurities and smells. But careful: this water is NOT safe to drink, germs can remain!",
+      "visual": "Cutaway: big dirt caught by pebbles, smaller by sand, tiny by charcoal. Then a big red 'NOT SAFE TO DRINK' stamp with a germ icon and a boiling pot icon. Label 'SCIENCE + WARNING'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगली बार बनाएँगे: रंग बदलने वाला जादुई पानी! बनाओ तो दोस्त को भी भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next build: magic colour-changing water! Make it, send it to a friend, and subscribe!",
+      "visual": "Next-build card: magic colour-changing water. Share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: Outdoor courtyard table with a plastic bottle, scissors, cotton, crushed charcoal, fine sand, coarse sand, pebbles, a glass, a jug of muddy water. Purza with goggles."
+}

@@ -1,0 +1,47 @@
+{
+  "episode": "Quiz: dog chasing you",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "गली में एक कुत्ता भौंकते हुए तुम्हारी तरफ़ आ रहा है! भागोगे, या एक जगह खड़े रहोगे? पहले कमेंट में जवाब लिखो!",
+      "en": "A barking dog is running at you in the street! Run, or stand still? Comment your answer first!",
+      "visual": "The dog barks and runs toward Purza. Split choice 'A: RUN' vs 'B: STAND STILL'. Comment bubble."
+    },
+    {
+      "shot": "run",
+      "label_hi": "भागना: ख़तरा!",
+      "label_en": "RUNNING: DANGER",
+      "hi": "भागते ही कुत्ते को लगता है कि ये खेल है या शिकार, और वो और तेज़ी से पीछा करता है। कुत्ता हमसे बहुत तेज़ दौड़ता है!",
+      "en": "When you run, the dog thinks it's a game or prey and chases harder. Dogs run much faster than us!",
+      "visual": "A mannequin runs; the dog speeds up excitedly (speed counter dog > human). Red tint, label 'RUNNING: DANGER'."
+    },
+    {
+      "shot": "tree",
+      "label_hi": "पेड़ की तरह खड़े रहो",
+      "label_en": "STAND LIKE A TREE",
+      "hi": "सही तरीका: एक जगह पेड़ की तरह खड़े हो जाओ, हाथ शरीर से सटा लो, और कुत्ते की आँखों में सीधा मत घूरो।",
+      "en": "The right way: stand still like a tree, arms close to your body, and don't stare into its eyes.",
+      "visual": "Purza stands still like a tree (a tree outline overlays him), arms tucked, eyes looking down. The dog slows and stops. Green glow, label 'STAND LIKE A TREE'."
+    },
+    {
+      "shot": "back",
+      "label_hi": "धीरे-धीरे पीछे",
+      "label_en": "BACK AWAY SLOWLY",
+      "hi": "जब कुत्ता शांत होकर सूँघने लगे, तो बिना पीठ दिखाए धीरे-धीरे पीछे हटो। काट ले, तो तुरंत किसी बड़े को बताओ और डॉक्टर के पास जाओ।",
+      "en": "When it calms down and sniffs, back away slowly without turning around. If bitten, tell an adult and see a doctor right away.",
+      "visual": "The dog sniffs and loses interest; Purza steps back slowly facing it. A small doctor icon appears for 'if bitten'. Label 'BACK AWAY SLOWLY'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "तो सही जवाब है, पेड़ की तरह खड़े रहो! ये वीडियो अपने छोटे भाई-बहन को भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "So the right answer: stand still like a tree! Send this to your younger siblings, and subscribe!",
+      "visual": "'✓ STAND STILL' stamp, share arrow ('send to younger siblings'), subscribe click."
+    }
+  ],
+  "set": "SET: A quiet residential lane in the afternoon, parked scooters, a gate, a street dog (friendly design, not scary) barking and running toward Purza."
+}

@@ -1,0 +1,63 @@
+{
+  "episode": "DIY: phone projector",
+  "tail_seconds": 2.5,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "सिर्फ़ एक डिब्बे और थोड़े से पानी से, अपने फ़ोन का प्रोजेक्टर बनाओगे? चलो, Purza के साथ बनाते हैं!",
+      "en": "Turn your phone into a projector with just a box and some water? Let's build it with Purza!",
+      "visual": "Close-up of a phone playing a cartoon; it shrinks into a shoebox and a giant picture appears on the wall. Purza claps. Title 'Purza बनाओ: PHONE PROJECTOR' slams in. Craft items fly onto the desk."
+    },
+    {
+      "shot": "step_1",
+      "label_hi": "स्टेप 1: पानी का लेंस",
+      "label_en": "STEP 1: WATER LENS",
+      "hi": "दो गोल, पारदर्शी, उभरे हुए प्लास्टिक के ढक्कन लो, किनारे चिपकाओ और बीच में साफ़ पानी भरो। ये बन गया उत्तल लेंस!",
+      "en": "Take two round, clear, domed plastic lids, glue their edges and fill them with clean water. That's a convex lens!",
+      "visual": "Top-down shot: two clear domed lids, rim glue being applied, lids pressed together, water poured in through a small gap. Text 'STEP 1: WATER LENS'. Light rays pass through and bend to a point (convex). Label 'CONVEX LENS'."
+    },
+    {
+      "shot": "step_2",
+      "label_hi": "स्टेप 2: काला डिब्बा",
+      "label_en": "STEP 2: BLACK BOX",
+      "hi": "अब जूते के डिब्बे को अंदर से काला रंग दो, एक तरफ़ गोल छेद काटो, और उसमें ये लेंस फिट कर दो।",
+      "en": "Now paint a shoebox black inside, cut a round hole on one side and fit the lens into it.",
+      "visual": "Shoebox opens, inside gets painted black in a quick time-lapse. A circle is drawn and cut on the short side; the water lens is pressed in. 'STEP 2: BLACK BOX'."
+    },
+    {
+      "shot": "step_3",
+      "label_hi": "स्टेप 3: फ़ोन उल्टा",
+      "label_en": "STEP 3: PHONE UPSIDE DOWN",
+      "hi": "फ़ोन की ब्राइटनेस पूरी करो, स्क्रीन घूमना बंद करो, और फ़ोन को उल्टा करके डिब्बे में लेंस के सामने खड़ा करो।",
+      "en": "Turn brightness to full, lock screen rotation, and stand the phone upside down in the box, facing the lens.",
+      "visual": "Phone screen shows brightness slider to max and a rotation-lock icon. Phone rotates upside down and stands on a small eraser stand inside the box facing the lens. 'STEP 3: PHONE UPSIDE DOWN'."
+    },
+    {
+      "shot": "step_4",
+      "label_hi": "स्टेप 4: फ़ोकस",
+      "label_en": "STEP 4: FOCUS",
+      "hi": "कमरा पूरा अंधेरा करो, और फ़ोन को धीरे-धीरे आगे-पीछे खिसकाओ, जब तक दीवार पर तस्वीर साफ़ न दिख जाए!",
+      "en": "Make the room fully dark and slide the phone back and forth until the picture on the wall turns sharp!",
+      "visual": "Room lights switch off. A beam leaves the lens to the wall; blurry picture. Phone slides back and forth (arrows) until the image snaps sharp. 'STEP 4: FOCUS'. Purza says 'wow' face."
+    },
+    {
+      "shot": "science",
+      "label_hi": "साइंस",
+      "label_en": "THE SCIENCE",
+      "hi": "उत्तल लेंस रोशनी को मोड़कर तस्वीर को बड़ा और उल्टा कर देता है। इसीलिए फ़ोन को पहले से उल्टा रखा था!",
+      "en": "A convex lens bends light, making the picture bigger and upside down. That's why we flipped the phone first!",
+      "visual": "Side X-ray diagram: rays from the phone cross inside the lens and flip, making a bigger upside-down image, which is upright because the phone was flipped. Label 'THE SCIENCE'."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगली बार बनाएँगे: बिना बिजली का फ़ोन स्पीकर! बनाओ तो अपने दोस्त को भी भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next build: a phone speaker that needs no electricity! Make it, send it to a friend, and don't forget to subscribe!",
+      "visual": "Next-build card: a paper-cup speaker silhouette. Share arrow, subscribe click, Purza waves with the projector glowing behind."
+    }
+  ],
+  "set": "SET: A cosy kid's study desk at evening: wooden table, desk lamp, pencil stand, craft supplies (shoebox, scissors, glue, two clear domed lids, water jug, black paint), a plain white wall behind. Purza wears tiny safety goggles on his head."
+}

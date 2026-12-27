@@ -1,0 +1,71 @@
+{
+  "episode": "Pressure cooker",
+  "tail_seconds": 2.5,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "कुकर के अंदर भाप का दबाव बढ़ रहा है! लगभग 120°C पर खाना पकता है। अगर भाप न निकले, तो क्या होगा? चलो, पुर्ज़े-पुर्ज़े खोलकर देखते हैं!",
+      "en": "Steam pressure is building inside the cooker! Food cooks at around 120°C. What happens if the steam cannot escape? Let's open it piece by piece and find out!",
+      "visual": "Wide 35 mm shot, slow dolly to the lid, ending low-angle. Flame flickers, thin steam curls from the regulator, regulator vibrates. Big animated '120°C' with 'लगभग / APPROX.' tag. Purza's eyes widen, he steps back, points, then turns to camera with a question face. Circular scan effect transitions out."
+    },
+    {
+      "shot": "part_1",
+      "label_hi": "ढक्कन",
+      "label_en": "LID",
+      "hi": "सबसे पहले है ढक्कन। यह कुकर को बंद रखता है, ताकि भाप अंदर रहे और दबाव बन सके।",
+      "en": "First comes the lid. It closes the cooker, keeping steam inside so pressure can build up.",
+      "visual": "Close-up of the assembled cooker; slow orbit to an elevated angle. The lid rises 20 cm straight up along the centre axis in an exploded view. Cyan outline traces the lid, arrows press inward to show it sealing. Label 'LID / ढक्कन' top-left. Purza points and makes a circular hand gesture."
+    },
+    {
+      "shot": "part_2",
+      "label_hi": "रबर की सील",
+      "label_en": "GASKET",
+      "hi": "ढक्कन के नीचे रबर की सील होती है। यह दोनों हिस्सों के बीच खाली जगह बंद करके भाप को बाहर जाने से रोकती है।",
+      "en": "Under the lid sits a rubber gasket. It seals the gap between the two parts and prevents steam from escaping.",
+      "visual": "Macro of the lid underside; 90° move along the groove. The black rubber gasket lifts a few cm out of its groove and seats back. Blue-white steam particles try to pass the gap and stop once it's sealed. Cyan glow + pressing arrows. Purza pinches two fingers together and nods."
+    },
+    {
+      "shot": "part_3",
+      "label_hi": "भाप की नली और वज़न",
+      "label_en": "VENT TUBE & REGULATOR",
+      "hi": "अब आती है भाप की नली और ऊपर का वज़न। नली भाप बाहर पहुँचाती है और वज़न दबाव को काबू में रखता है।",
+      "en": "Next are the steam vent and the regulator on top. The vent carries steam out, while the regulator controls pressure.",
+      "visual": "Extreme close-up of the central vent tube, camera rises up it and orbits 120° around the weight. X-ray shows the hollow channel; steam travels up and escapes around the regulator, which lifts slightly and settles, repeating gently. Two pointer labels: VENT TUBE, PRESSURE REGULATOR. Purza follows the steam and nods."
+    },
+    {
+      "shot": "danger",
+      "label_hi": "खतरा: बंद भाप की नली",
+      "label_en": "DANGER: BLOCKED VENT",
+      "hi": "लेकिन अगर भाप की नली खाने से बंद हो जाए, तो भाप आसानी से नहीं निकलेगी और कुकर में खतरनाक दबाव बढ़ सकता है।",
+      "en": "But if food blocks the steam vent, steam cannot escape properly, and dangerous pressure can build inside the cooker.",
+      "visual": "Lighting dims, red warning tint. Slow-motion grain of food drifts into the vent and blocks it. X-ray cutaway: steam thickens, red pressure arrows grow, a gauge needle climbs into red. Red warning lights pulse. Label 'DANGER: BLOCKED VENT'. Purza jumps back, arms up, then looks seriously at camera. Freeze before anything bursts."
+    },
+    {
+      "shot": "safety_1",
+      "label_hi": "सुरक्षा वाल्व",
+      "label_en": "SAFETY DEVICE",
+      "hi": "इसीलिए कुकर में सुरक्षा वाल्व होता है। जरूरत पड़ने पर यह खुलकर भाप का दबाव बाहर निकालने में मदद करता है।",
+      "en": "That is why cookers have a safety device. When needed, it opens to help release excess steam pressure.",
+      "visual": "Warm light returns with a green accent. Macro of the separate safety device beside the vent tube. X-ray shows the fusible plug; controlled steam jets out sideways, away from Purza, while pressure arrows shrink and the gauge falls to green. Green outline + ✓. Purza relaxes and gives a thumbs-up."
+    },
+    {
+      "shot": "safety_2",
+      "label_hi": "ढक्कन का लॉक और सुरक्षा",
+      "label_en": "LID LOCK & SAFETY",
+      "hi": "ढक्कन का लॉक दबाव रहते खुलने से रोकता है। सील, वज़न, नली और सुरक्षा वाल्व मिलकर कुकर को सुरक्षित रखते हैं।",
+      "en": "The lid lock prevents opening while pressure remains inside. The gasket, regulator, vent and safety device work together to protect us.",
+      "visual": "45° close orbit of the lid edge; X-ray of the lid sitting inside the rim with steam arrows pressing it outward so it can't open. Green highlights, then gasket, vent, regulator and safety device light up one by one with ✓. 180° orbit with five labels. Purza sweeps his arm across the cooker and smiles."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगले एपिसोड में: हवाई जहाज़ आसमान में कैसे टिकता है! ये वीडियो उस दोस्त को भेजो जिसके घर रोज़ कुकर की सीटी बजती है, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next episode: how does an airplane stay up in the sky? Send this to a friend whose cooker whistles every day, and don't forget to subscribe!",
+      "visual": "End card: navy gradient, a passenger airplane flies across the top. 'NEXT EPISODE' + Hindi question. Share icon, then subscribe button with cursor click and bell. Purza waves and points at the plane."
+    }
+  ],
+  "set": "SET (ChatGPT brief): Modern Indian kitchen, cream tiles, dark granite counter, steel sink, wooden cabinets, two-burner gas stove with blue flame, afternoon sunlight from a left window, masala dabba, steel plates, rice bowl. Steel Indian pressure cooker on the front burner is the hero object; background softly blurred. Purza stands on the counter beside it."
+}

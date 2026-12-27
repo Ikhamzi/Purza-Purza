@@ -1,0 +1,71 @@
+{
+  "episode": "Submarine",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "समुद्र में तीन सौ मीटर नीचे, पानी इतना दबाव डालता है, जितना हर हथेली पर एक कार का वज़न! फिर पनडुब्बी पिचकती क्यों नहीं? चलो, पुर्ज़े-पुर्ज़े खोलकर देखते हैं!",
+      "en": "Three hundred metres down, water presses like a car's weight on every palm! So why isn't the submarine crushed? Let's open it up, part by part!",
+      "visual": "The submarine descends; a depth counter rolls to '300 m'. Pressure arrows squeeze in from all sides; a car-weight icon on a palm. Purza looks worried. Scan transition."
+    },
+    {
+      "shot": "hull",
+      "label_hi": "मज़बूत गोल ढाँचा",
+      "label_en": "PRESSURE HULL",
+      "hi": "सबसे पहले, अंदर का ढाँचा। ये मोटे स्टील का बना एक लंबा गोल पाइप जैसा होता है, क्योंकि गोल आकार दबाव को सबसे अच्छी तरह झेलता है।",
+      "en": "First, the inner hull. It's a long round tube of thick steel, because a round shape resists pressure best.",
+      "visual": "X-ray: thick round inner hull inside the outer shape; arrows spread evenly around the circle. Label 'PRESSURE HULL'."
+    },
+    {
+      "shot": "ballast",
+      "label_hi": "बैलास्ट टैंक",
+      "label_en": "BALLAST TANKS",
+      "hi": "डूबने के लिए, बाहर लगे बैलास्ट टैंकों में समुद्र का पानी भरा जाता है। पनडुब्बी भारी हो जाती है, और नीचे जाने लगती है।",
+      "en": "To dive, the outer ballast tanks fill with sea water. The submarine gets heavier and sinks.",
+      "visual": "Cutaway of outer ballast tanks: vents open on top, sea water rushes in, the sub tilts slightly and sinks. Label 'BALLAST TANKS'."
+    },
+    {
+      "shot": "air",
+      "label_hi": "दबी हुई हवा",
+      "label_en": "COMPRESSED AIR",
+      "hi": "ऊपर आने के लिए, बहुत दबी हुई हवा टैंकों में छोड़ी जाती है। हवा पानी को बाहर धकेल देती है, और पनडुब्बी हल्की होकर ऊपर उठती है।",
+      "en": "To rise, high-pressure air is released into the tanks. It pushes the water out, and the lighter submarine floats up.",
+      "visual": "High-pressure air bottles release; air pushes water out of the tank bottoms in bubbles; the sub rises. Label 'COMPRESSED AIR'."
+    },
+    {
+      "shot": "danger",
+      "label_hi": "ख़तरा: गहराई की हद",
+      "label_en": "DANGER: CRUSH DEPTH",
+      "hi": "लेकिन हर पनडुब्बी की एक हद होती है। अगर वो उससे ज़्यादा गहराई में चली जाए, तो पानी का दबाव ढाँचे को पिचका सकता है!",
+      "en": "But every submarine has a limit. If it goes deeper than that, water pressure can crush the hull!",
+      "visual": "Red tint: the depth counter passes a red 'LIMIT' line; hull creak lines and stress glow appear (cut before failure). Label 'DANGER: CRUSH DEPTH'."
+    },
+    {
+      "shot": "gauge",
+      "label_hi": "गहराई मीटर",
+      "label_en": "DEPTH GAUGE",
+      "hi": "इसीलिए गहराई मीटर हर पल गहराई बताता है, और ढाँचा उस हद से काफ़ी ज़्यादा मज़बूत बनाया जाता है, ताकि सुरक्षा बनी रहे।",
+      "en": "That's why a depth gauge shows the depth every second, and the hull is built much stronger than its limit.",
+      "visual": "Control room: depth gauge needle, a big safety margin bar showing 'limit' far below 'operating depth'. Label 'DEPTH GAUGE'."
+    },
+    {
+      "shot": "blow",
+      "label_hi": "इमरजेंसी ब्लो",
+      "label_en": "EMERGENCY BLOW",
+      "hi": "ख़तरे में, एक बटन से सारे टैंकों में एक साथ हवा भर दी जाती है, और पनडुब्बी तेज़ी से ऊपर आ जाती है। ढाँचा, टैंक, हवा और मीटर, मिलकर नाविकों को बचाते हैं!",
+      "en": "In an emergency, one control blasts air into all the tanks at once and the submarine shoots up. Hull, tanks, air and gauge keep the crew safe together!",
+      "visual": "A big emergency lever is pulled; all tanks blast air at once; the sub surges upward and breaks the surface with spray. Hull, tanks, air, gauge glow ✓. Purza cheers."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगले एपिसोड में: एस्केलेटर की सीढ़ियाँ ज़मीन में कहाँ गायब हो जाती हैं! ये वीडियो उस दोस्त को भेजो जिसे समुद्र पसंद है, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next episode: where do escalator steps disappear to? Send this to a friend who loves the ocean, and subscribe!",
+      "visual": "End card: escalator silhouette for next episode. Share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: Deep blue ocean, god rays from the surface fading into darkness, particles drifting, a sleek dark-grey submarine. Purza visible through a porthole and as a narrator on screen."
+}

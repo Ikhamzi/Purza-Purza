@@ -1,0 +1,71 @@
+{
+  "episode": "Fire extinguisher",
+  "tail_seconds": 2.2,
+  "lines": [
+    {
+      "shot": "hook",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "आग छोटी हो, तो उसे बुझाने के लिए हमारे पास बस कुछ ही सेकंड होते हैं! लाल सिलेंडर उसे इतनी जल्दी कैसे बुझाता है? चलो, पुर्ज़े-पुर्ज़े खोलकर देखते हैं!",
+      "en": "A small fire gives us only seconds to put it out! How does the red cylinder do it so fast? Let's open it up, part by part!",
+      "visual": "A small flame grows in the bin; a countdown '3…2…1' appears. Purza grabs the extinguisher. Scan transition."
+    },
+    {
+      "shot": "cylinder",
+      "label_hi": "दबाव वाला सिलेंडर",
+      "label_en": "PRESSURISED CYLINDER",
+      "hi": "सबसे पहले, सिलेंडर। इसके अंदर सूखा पाउडर भरा होता है, और साथ में दबी हुई गैस, जो पाउडर को ज़ोर से बाहर धकेलती है।",
+      "en": "First, the cylinder. It's filled with dry powder plus compressed gas that pushes the powder out with force.",
+      "visual": "X-ray cylinder: dry powder fills the body, compressed gas above. Label 'PRESSURISED CYLINDER'."
+    },
+    {
+      "shot": "pin",
+      "label_hi": "सेफ़्टी पिन",
+      "label_en": "SAFETY PIN",
+      "hi": "ऊपर लगी सेफ़्टी पिन हैंडल को बंद रखती है, ताकि गलती से सिलेंडर न चल जाए।",
+      "en": "The safety pin on top locks the handle so it can't go off by accident.",
+      "visual": "Macro of the safety pin locking the lever. Label 'SAFETY PIN'."
+    },
+    {
+      "shot": "lever",
+      "label_hi": "हैंडल और नोज़ल",
+      "label_en": "LEVER AND NOZZLE",
+      "hi": "पिन निकालकर हैंडल दबाते ही वाल्व खुलता है, और पाउडर पाइप और नोज़ल से तेज़ी से बाहर निकलता है।",
+      "en": "Pull the pin and squeeze the lever: the valve opens and powder rushes out through the hose and nozzle.",
+      "visual": "Pin pulled, lever squeezed, valve X-ray opens; powder rushes through hose and nozzle. Label 'LEVER AND NOZZLE'."
+    },
+    {
+      "shot": "danger",
+      "label_hi": "ख़तरा: ग़लत चीज़ से बुझाना",
+      "label_en": "DANGER: WRONG METHOD",
+      "hi": "लेकिन तेल या बिजली की आग पर पानी डालोगे, तो आग फैल सकती है, या करंट लग सकता है!",
+      "en": "But water on an oil or electrical fire can spread the flames or give you a shock!",
+      "visual": "Red tint: a bucket of water splashed toward a frying-pan fire flares up, and toward a sparking socket strip shows a shock icon (cut before impact). Label 'DANGER: WRONG METHOD'."
+    },
+    {
+      "shot": "powder",
+      "label_hi": "पाउडर: हवा बंद",
+      "label_en": "POWDER CUTS THE AIR",
+      "hi": "ये पाउडर आग पर एक परत बना देता है और जलने की रासायनिक क्रिया रोक देता है। इसीलिए ये बहुत तरह की आग पर काम करता है।",
+      "en": "The powder blankets the fire and stops the burning chemical reaction. That's why it works on many kinds of fire.",
+      "visual": "Powder cloud blankets the flames; a chemical-reaction icon breaks apart. Label 'POWDER CUTS THE AIR'."
+    },
+    {
+      "shot": "pass",
+      "label_hi": "चार स्टेप: खींचो, निशाना, दबाओ, घुमाओ",
+      "label_en": "PULL, AIM, SQUEEZE, SWEEP",
+      "hi": "याद रखो: पिन खींचो, आग की जड़ पर निशाना लगाओ, हैंडल दबाओ, और नोज़ल दाएँ-बाएँ घुमाओ। सिलेंडर, पिन, हैंडल और पाउडर, मिलकर आग हराते हैं!",
+      "en": "Remember: pull the pin, aim at the base, squeeze the lever and sweep side to side. Cylinder, pin, lever and powder beat the fire together!",
+      "visual": "Four big step icons in sequence: PULL, AIM at base, SQUEEZE, SWEEP side to side, with Purza demonstrating; fire out. Parts get ✓."
+    },
+    {
+      "shot": "outro",
+      "label_hi": "",
+      "label_en": "",
+      "hi": "अगले एपिसोड में: माइक्रोवेव खाना गर्म करता है, पर प्लेट ठंडी क्यों रहती है! ये वीडियो अपनी फ़ैमिली को भेजो, और सब्सक्राइब करना मत भूलना!",
+      "en": "Next episode: why does a microwave heat the food but not the plate? Send this to your family, and subscribe!",
+      "visual": "End card: microwave silhouette for next episode. Share arrow, subscribe click."
+    }
+  ],
+  "set": "SET: An office pantry corner with a small waste-bin fire starting, a red ABC dry-powder extinguisher on a wall bracket, a socket strip nearby. Purza in a tiny firefighter helmet."
+}
